@@ -1,0 +1,29 @@
+{
+	"name": "@lkj/api",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "node --watch --experimental-strip-types --experimental-transform-types src/server.ts",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "drizzle-kit migrate",
+		"db:studio": "drizzle-kit studio",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@orpc/client": "latest",
+		"@orpc/openapi": "1.13.9",
+		"@orpc/server": "latest",
+		"@orpc/zod": "1.13.9",
+		"better-sqlite3": "latest",
+		"drizzle-orm": "latest",
+		"h3": "latest",
+		"zod": "latest"
+	},
+	"devDependencies": {
+		"@types/better-sqlite3": "latest",
+		"drizzle-kit": "latest",
+		"typescript": "latest"
+	}
+}
