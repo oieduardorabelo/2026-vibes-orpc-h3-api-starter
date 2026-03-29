@@ -36,5 +36,5 @@ pnpm test
 - Generate migration after schema changes:
 
 ```bash
-pnpm --filter @lkj/api db:generate
+pnpm --filter @orpc-h3-api-starter/api db:generate
 ```

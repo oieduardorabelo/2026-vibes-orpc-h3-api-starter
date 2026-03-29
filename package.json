@@ -1,9 +1,9 @@
 {
-	"name": "lkj",
+	"name": "orpc-h3-api-starter",
 	"private": true,
 	"packageManager": "pnpm@10.6.5",
 	"scripts": {
-		"dev": "pnpm --filter @lkj/api dev",
+		"dev": "pnpm --filter @orpc-h3-api-starter/api dev",
 		"lint": "biome check .",
 		"lint:fix": "biome check --write .",
 		"typecheck": "pnpm -r run typecheck",

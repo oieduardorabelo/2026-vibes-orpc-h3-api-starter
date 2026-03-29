@@ -29,7 +29,7 @@ export function createApp(options: CreateAppOptions = {}) {
 				schemaConverters: [new ZodToJsonSchemaConverter()],
 				specGenerateOptions: {
 					info: {
-						title: "LKJ API",
+						title: "oRPC H3 API Starter API",
 						version: "0.0.0",
 					},
 				},

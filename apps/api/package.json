@@ -1,5 +1,5 @@
 {
-	"name": "@lkj/api",
+	"name": "@orpc-h3-api-starter/api",
 	"version": "0.0.0",
 	"private": true,
 	"type": "module",

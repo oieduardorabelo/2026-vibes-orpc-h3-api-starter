@@ -1,4 +1,4 @@
-# LKJ
+# oRPC H3 API Starter
 
 Type-safe API starter built with H3, oRPC, Drizzle, and SQLite.
 
@@ -43,10 +43,10 @@ pnpm check       # lint + typecheck + test
 ## API Package Commands
 
 ```bash
-pnpm --filter @lkj/api dev
-pnpm --filter @lkj/api db:generate
-pnpm --filter @lkj/api db:migrate
-pnpm --filter @lkj/api db:studio
+pnpm --filter @orpc-h3-api-starter/api dev
+pnpm --filter @orpc-h3-api-starter/api db:generate
+pnpm --filter @orpc-h3-api-starter/api db:migrate
+pnpm --filter @orpc-h3-api-starter/api db:studio
 ```
 
 ## Project Structure

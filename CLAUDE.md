@@ -15,12 +15,12 @@ pnpm check
 pnpm fix
 
 # Run the API dev server (from apps/api)
-pnpm --filter @lkj/api dev
+pnpm --filter @orpc-h3-api-starter/api dev
 
 # Database commands (from apps/api)
-pnpm --filter @lkj/api db:generate   # generate migration from schema changes
-pnpm --filter @lkj/api db:migrate    # apply migrations
-pnpm --filter @lkj/api db:studio     # open Drizzle Studio
+pnpm --filter @orpc-h3-api-starter/api db:generate   # generate migration from schema changes
+pnpm --filter @orpc-h3-api-starter/api db:migrate    # apply migrations
+pnpm --filter @orpc-h3-api-starter/api db:studio     # open Drizzle Studio
 ```
 
 ## Architecture
